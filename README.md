@@ -1,4 +1,6 @@
 # 🧹 LinClean — Linux System Cleaner (GUI & CLI)
+<img width="1142" height="1032" alt="image" src="https://github.com/user-attachments/assets/91aaa0f0-e9d1-44de-9a0d-27edd12cac63" />
+
 
 [![Language: Rust](https://img.shields.io/badge/Language-Rust-orange.svg)](https://www.rust-lang.org/)
 [![GUI: wxDragon / wxWidgets](https://img.shields.io/badge/GUI-wxDragon%20%2F%20GTK3-blue.svg)](https://crates.io/crates/wxdragon)
