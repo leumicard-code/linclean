@@ -1,0 +1,43 @@
+id: io.github.shaykadosh.LinClean
+runtime: org.gnome.Platform
+runtime-version: '50'
+sdk: org.gnome.Sdk
+command: linclean-entry
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=host
+  - --filesystem=/tmp
+  - --talk-name=org.freedesktop.Flatpak
+modules:
+  - name: linclean
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 linclean /app/bin/linclean
+      - install -Dm755 linclean-gui /app/bin/linclean-gui
+      - |
+        cat << 'EOF' > /app/bin/linclean-entry
+        #!/bin/sh
+        if [ "$#" -gt 0 ]; then
+            exec /app/bin/linclean "$@"
+        else
+            exec /app/bin/linclean-gui
+        fi
+        EOF
+        chmod +x /app/bin/linclean-entry
+      - install -Dm644 io.github.shaykadosh.LinClean.desktop /app/share/applications/io.github.shaykadosh.LinClean.desktop
+      - install -Dm644 io.github.shaykadosh.LinClean.metainfo.xml /app/share/metainfo/io.github.shaykadosh.LinClean.metainfo.xml
+      - install -Dm644 io.github.shaykadosh.LinClean.svg /app/share/icons/hicolor/scalable/apps/io.github.shaykadosh.LinClean.svg
+    sources:
+      - type: file
+        path: target-flatpak/release/linclean
+      - type: file
+        path: target-flatpak/release/linclean-gui
+      - type: file
+        path: data/io.github.shaykadosh.LinClean.desktop
+      - type: file
+        path: data/io.github.shaykadosh.LinClean.metainfo.xml
+      - type: file
+        path: data/io.github.shaykadosh.LinClean.svg

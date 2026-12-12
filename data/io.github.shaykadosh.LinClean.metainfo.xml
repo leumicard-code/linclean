@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shaykadosh.LinClean</id>
+  <name>LinClean Pro</name>
+  <summary>BleachBit-grade System &amp; Privacy Cleaner (GUI + CLI)</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <launchable type="desktop-id">io.github.shaykadosh.LinClean.desktop</launchable>
+  <description>
+    <p>Fast Rust system and privacy cleaner with both GUI and CLI.</p>
+  </description>
+</component>

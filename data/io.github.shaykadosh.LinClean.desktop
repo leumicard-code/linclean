@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LinClean Pro
+Comment=Advanced System & Privacy Cleaner
+Exec=linclean-entry
+Icon=io.github.shaykadosh.LinClean
+Terminal=false
+Categories=System;Utility;
