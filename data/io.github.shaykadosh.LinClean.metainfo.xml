@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shaykadosh.LinClean</id>
+  <name>LinClean Pro</name>
+  <summary>BleachBit-grade System &amp; Privacy Cleaner (GTK4/Libadwaita GUI + CLI)</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <launchable type="desktop-id">io.github.shaykadosh.LinClean.desktop</launchable>
+  <description>
+    <p>Fast Rust system and privacy cleaner with a modern GTK4/Libadwaita desktop interface and CLI.</p>
+  </description>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.1.1" date="2026-12-19"/>
+  </releases>
+</component>

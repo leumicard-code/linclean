@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.90"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="8" y="8" width="112" height="112" rx="26" fill="url(#bg)"/>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Privacy & Security Shield -->
+  <path d="M64 24 L96 36 V64 C96 84 82 98 64 105 C46 98 32 84 32 64 V36 Z"
+        fill="url(#shield)"/>
+
+  <!-- Clean Sparkles -->
+  <path d="M64 42 Q66 60 84 62 Q66 64 64 82 Q62 64 44 62 Q62 60 64 42 Z"
+        fill="url(#bg)"/>
+  <path d="M80 39 Q81 45 87 46 Q81 47 80 53 Q79 47 73 46 Q79 45 80 39 Z"
+        fill="#0ea5e9"/>
+  <path d="M48 71 Q49 75 53 76 Q49 77 48 81 Q47 77 43 76 Q47 75 48 71 Z"
+        fill="#10b981"/>
+</svg>
