@@ -1,5 +1,6 @@
 # 🧹 LinClean — Linux System Cleaner (GUI & CLI)
 
+<img width="1089" height="917" alt="image" src="https://github.com/user-attachments/assets/a7bf9f54-aabf-4a90-8ea8-7ed064c9c21b" />
 
 
 [![Language: Rust](https://img.shields.io/badge/Language-Rust-orange.svg)](https://www.rust-lang.org/)
