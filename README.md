@@ -10,7 +10,7 @@
 **LinClean** is an ultra-fast, safe, BleachBit-style system cleaner for Linux written in **Rust**.  
 It provides both a **native desktop GUI** (powered by `wxdragon` / wxWidgets) and a **full-featured CLI**, scanning gigabytes of cache and junk files in milliseconds using multithreaded directory traversal.
 
-![LinClean Desktop GUI](assets/screenshot.png)
+
 
 ---
 
